@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Word Weld — Fuse the Pair</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./forge.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><img src="./mark.svg" width="34" height="34" alt=""><span>THE WORDWORKS<span class="brand-label"> / PUZZLE SHOP</span></span></div>
+      <button type="button" class="sound" data-action="sound" aria-pressed="false" aria-label="Mute sound"><span aria-hidden="true">◖))</span> SOUND ON</button>
+    </header>
+    <main id="game" aria-label="Word Weld"></main>
+    <footer class="footer"><span><i></i> WORDWORKS / COMPOUND DIVISION</span><span>BUILT FROM TWO WORDS<span class="brand-label"> · MADE TO FIT</span></span></footer>
+    <p id="announcer" class="sr-only" role="status" aria-atomic="true"></p>
+  </div>
+  <noscript>Word Weld needs JavaScript to run.</noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
